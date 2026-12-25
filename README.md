@@ -36,7 +36,7 @@ The objective of this project is to predict whether a diabetic patient will be r
 - Matplotlib
 
 ## Repository Files
-- `readmission_learning_EN.ipynb` — Source code and explanations
+- `Data Mining Project (Diabetes Hospital Readmission Prediction).ipynb` — Source code and explanations
 - `diabetic_data.csv` — Original dataset
 - `IDS_mapping.csv` — Dataset ID mapping
 
